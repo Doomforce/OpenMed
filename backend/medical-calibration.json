@@ -1,0 +1,16 @@
+{
+  "Atelectasis": 0.35,
+  "Cardiomegaly": 0.55,
+  "Consolidation": 0.40,
+  "Edema": 0.50,
+  "Effusion": 0.60,
+  "Infiltration": 0.45,
+  "Mass": 0.50,
+  "Nodule": 0.45,
+  "Pneumonia": 0.38,
+  "Pneumothorax": 0.40,
+  "Fibrosis": 0.35,
+  "Emphysema": 0.40,
+  "Pleural Thickening": 0.30,
+  "Hernia": 0.20
+}

@@ -1,0 +1,17 @@
+# OpenMed training setup (new PC)
+
+# 1) Create and activate a virtual environment
+python -m venv .venv
+source .venv/bin/activate
+
+# 2) Install dependencies
+pip install --upgrade pip
+pip install -r requirements.txt
+
+# If you need GPU support, install the correct PyTorch build from
+# https://pytorch.org/get-started/locally/
+
+# 3) Open the notebook
+# In VS Code: open backend/mura_training.ipynb and run cells
+# Or use Jupyter in a terminal:
+# jupyter notebook
